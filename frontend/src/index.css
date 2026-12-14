@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+:root {
+  --forest-900: #14532d;
+  --forest-800: #166534;
+  --forest-700: #15803d;
+  --forest-50: #f0fdf4;
+  --forest-100: #dcfce7;
+  --bg-page: #f8faf9;
+  --border-subtle: #e5e7eb;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: #111827;
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+.gov-table th {
+  background-color: #f3f4f6;
+  color: #1f2937;
+  font-weight: 600;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  border-bottom: 1px solid #d1d5db;
+}

@@ -1,0 +1,17 @@
+# Secrets & Environment
+.env
+*.env.local
+reports/initial_department_credentials.csv
+
+# Dependencies & Build Outputs
+node_modules/
+frontend/dist/
+backend/dist/
+.pytest_cache/
+__pycache__/
+*.pyc
+
+# Local Database & Runtime Files
+database/*.db
+uploads/
+exports/

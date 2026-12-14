@@ -1,0 +1,62 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: nhb2026-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-nagaland_handbook_2026}
+      POSTGRES_USER: ${POSTGRES_USER:-handbook_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./database/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-handbook_user} -d ${POSTGRES_DB:-nagaland_handbook_2026}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: nhb2026-backend
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-handbook_user}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-nagaland_handbook_2026}
+      SOURCE_DEPARTMENTS_DIR: /app/source_files/departments
+      SOURCE_DOCUMENTS_DIR: /app/source_files/documents
+      UPLOADS_DIR: /app/uploads
+      EXPORTS_DIR: /app/exports
+      REPORTS_DIR: /app/reports
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./source_files:/app/source_files:ro
+      - ./uploads:/app/uploads
+      - ./exports:/app/exports
+      - ./reports:/app/reports
+    command: ["node", "dist/server.js"]
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+      args:
+        VITE_API_BASE_URL: ${VITE_API_BASE_URL:-http://localhost:8000/api}
+    container_name: nhb2026-frontend
+    restart: unless-stopped
+    depends_on:
+      - backend
+    ports:
+      - "3000:3000"
+
+volumes:
+  pgdata:

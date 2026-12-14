@@ -1,0 +1,2100 @@
+[
+  {
+    "filename": "0 . Content (HB).xlsx",
+    "department_code": "META_TOC",
+    "department_name": "Handbook Table of Contents (Reference File)",
+    "mapping_confidence": "ADMIN_REVIEW_REQUIRED",
+    "worksheet_name": "Sheet1",
+    "workbook_issues": [
+      "Master table of contents workbook, not a departmental data-entry template."
+    ],
+    "worksheet_issues": [
+      "Contains 6 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Stray/scratch cell(s) outside main table at column(s): [16384]."
+    ]
+  },
+  {
+    "filename": "1 & 2. General,Geographical & Demographic Profile and Economy of the State.xlsx",
+    "department_code": "DEPT_01_02_DES_DEMOGRAPHY",
+    "department_name": "Directorate of Economics & Statistics (General, Geography & Demography)",
+    "mapping_confidence": "MEDIUM",
+    "worksheet_name": "Sheet1",
+    "workbook_issues": [
+      "Chapters 1 & 2 (General, Geographic & Demographic Profile). Confirm whether assigned to Economics & Statistics or separate Census/General nodal account."
+    ],
+    "worksheet_issues": [
+      "Contains 3 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 3 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "1 & 2. General,Geographical & Demographic Profile and Economy of the State.xlsx",
+    "department_code": "DEPT_01_02_DES_DEMOGRAPHY",
+    "department_name": "Directorate of Economics & Statistics (General, Geography & Demography)",
+    "mapping_confidence": "MEDIUM",
+    "worksheet_name": "Sheet2",
+    "workbook_issues": [
+      "Chapters 1 & 2 (General, Geographic & Demographic Profile). Confirm whether assigned to Economics & Statistics or separate Census/General nodal account."
+    ],
+    "worksheet_issues": [
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "1 & 2. General,Geographical & Demographic Profile and Economy of the State.xlsx",
+    "department_code": "DEPT_01_02_DES_DEMOGRAPHY",
+    "department_name": "Directorate of Economics & Statistics (General, Geography & Demography)",
+    "mapping_confidence": "MEDIUM",
+    "worksheet_name": "Sheet3",
+    "workbook_issues": [
+      "Chapters 1 & 2 (General, Geographic & Demographic Profile). Confirm whether assigned to Economics & Statistics or separate Census/General nodal account."
+    ],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "1 & 2. General,Geographical & Demographic Profile and Economy of the State.xlsx",
+    "department_code": "DEPT_01_02_DES_DEMOGRAPHY",
+    "department_name": "Directorate of Economics & Statistics (General, Geography & Demography)",
+    "mapping_confidence": "MEDIUM",
+    "worksheet_name": "Sheet14",
+    "workbook_issues": [
+      "Chapters 1 & 2 (General, Geographic & Demographic Profile). Confirm whether assigned to Economics & Statistics or separate Census/General nodal account."
+    ],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Stray/scratch cell(s) outside main table at column(s): [10]."
+    ]
+  },
+  {
+    "filename": "1 & 2. General,Geographical & Demographic Profile and Economy of the State.xlsx",
+    "department_code": "DEPT_01_02_DES_DEMOGRAPHY",
+    "department_name": "Directorate of Economics & Statistics (General, Geography & Demography)",
+    "mapping_confidence": "MEDIUM",
+    "worksheet_name": "Sheet4",
+    "workbook_issues": [
+      "Chapters 1 & 2 (General, Geographic & Demographic Profile). Confirm whether assigned to Economics & Statistics or separate Census/General nodal account."
+    ],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "1 & 2. General,Geographical & Demographic Profile and Economy of the State.xlsx",
+    "department_code": "DEPT_01_02_DES_DEMOGRAPHY",
+    "department_name": "Directorate of Economics & Statistics (General, Geography & Demography)",
+    "mapping_confidence": "MEDIUM",
+    "worksheet_name": "Sheet5",
+    "workbook_issues": [
+      "Chapters 1 & 2 (General, Geographic & Demographic Profile). Confirm whether assigned to Economics & Statistics or separate Census/General nodal account."
+    ],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "1 & 2. General,Geographical & Demographic Profile and Economy of the State.xlsx",
+    "department_code": "DEPT_01_02_DES_DEMOGRAPHY",
+    "department_name": "Directorate of Economics & Statistics (General, Geography & Demography)",
+    "mapping_confidence": "MEDIUM",
+    "worksheet_name": "Sheet6",
+    "workbook_issues": [
+      "Chapters 1 & 2 (General, Geographic & Demographic Profile). Confirm whether assigned to Economics & Statistics or separate Census/General nodal account."
+    ],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "1 & 2. General,Geographical & Demographic Profile and Economy of the State.xlsx",
+    "department_code": "DEPT_01_02_DES_DEMOGRAPHY",
+    "department_name": "Directorate of Economics & Statistics (General, Geography & Demography)",
+    "mapping_confidence": "MEDIUM",
+    "worksheet_name": "Sheet7",
+    "workbook_issues": [
+      "Chapters 1 & 2 (General, Geographic & Demographic Profile). Confirm whether assigned to Economics & Statistics or separate Census/General nodal account."
+    ],
+    "worksheet_issues": [
+      "Contains 26 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "1 & 2. General,Geographical & Demographic Profile and Economy of the State.xlsx",
+    "department_code": "DEPT_01_02_DES_DEMOGRAPHY",
+    "department_name": "Directorate of Economics & Statistics (General, Geography & Demography)",
+    "mapping_confidence": "MEDIUM",
+    "worksheet_name": "Sheet8",
+    "workbook_issues": [
+      "Chapters 1 & 2 (General, Geographic & Demographic Profile). Confirm whether assigned to Economics & Statistics or separate Census/General nodal account."
+    ],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "1 & 2. General,Geographical & Demographic Profile and Economy of the State.xlsx",
+    "department_code": "DEPT_01_02_DES_DEMOGRAPHY",
+    "department_name": "Directorate of Economics & Statistics (General, Geography & Demography)",
+    "mapping_confidence": "MEDIUM",
+    "worksheet_name": "Sheet9",
+    "workbook_issues": [
+      "Chapters 1 & 2 (General, Geographic & Demographic Profile). Confirm whether assigned to Economics & Statistics or separate Census/General nodal account."
+    ],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "1 & 2. General,Geographical & Demographic Profile and Economy of the State.xlsx",
+    "department_code": "DEPT_01_02_DES_DEMOGRAPHY",
+    "department_name": "Directorate of Economics & Statistics (General, Geography & Demography)",
+    "mapping_confidence": "MEDIUM",
+    "worksheet_name": "Sheet10",
+    "workbook_issues": [
+      "Chapters 1 & 2 (General, Geographic & Demographic Profile). Confirm whether assigned to Economics & Statistics or separate Census/General nodal account."
+    ],
+    "worksheet_issues": [
+      "Contains 6 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "1 & 2. General,Geographical & Demographic Profile and Economy of the State.xlsx",
+    "department_code": "DEPT_01_02_DES_DEMOGRAPHY",
+    "department_name": "Directorate of Economics & Statistics (General, Geography & Demography)",
+    "mapping_confidence": "MEDIUM",
+    "worksheet_name": "Sheet11",
+    "workbook_issues": [
+      "Chapters 1 & 2 (General, Geographic & Demographic Profile). Confirm whether assigned to Economics & Statistics or separate Census/General nodal account."
+    ],
+    "worksheet_issues": [
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 2 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "1 & 2. General,Geographical & Demographic Profile and Economy of the State.xlsx",
+    "department_code": "DEPT_01_02_DES_DEMOGRAPHY",
+    "department_name": "Directorate of Economics & Statistics (General, Geography & Demography)",
+    "mapping_confidence": "MEDIUM",
+    "worksheet_name": "Sheet12",
+    "workbook_issues": [
+      "Chapters 1 & 2 (General, Geographic & Demographic Profile). Confirm whether assigned to Economics & Statistics or separate Census/General nodal account."
+    ],
+    "worksheet_issues": []
+  },
+  {
+    "filename": "1 & 2. General,Geographical & Demographic Profile and Economy of the State.xlsx",
+    "department_code": "DEPT_01_02_DES_DEMOGRAPHY",
+    "department_name": "Directorate of Economics & Statistics (General, Geography & Demography)",
+    "mapping_confidence": "MEDIUM",
+    "worksheet_name": "Sheet13",
+    "workbook_issues": [
+      "Chapters 1 & 2 (General, Geographic & Demographic Profile). Confirm whether assigned to Economics & Statistics or separate Census/General nodal account."
+    ],
+    "worksheet_issues": [
+      "Contains 36 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "10.  Fisheries..xlsx",
+    "department_code": "DEPT_10_FISHERIES",
+    "department_name": "Department of Fisheries & Aquatic Resources",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "District wise",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "10.  Fisheries..xlsx",
+    "department_code": "DEPT_10_FISHERIES",
+    "department_name": "Department of Fisheries & Aquatic Resources",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Production",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "10.  Fisheries..xlsx",
+    "department_code": "DEPT_10_FISHERIES",
+    "department_name": "Department of Fisheries & Aquatic Resources",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Other Aquatic",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "10.  Fisheries..xlsx",
+    "department_code": "DEPT_10_FISHERIES",
+    "department_name": "Department of Fisheries & Aquatic Resources",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Resources",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 4 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 1 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "11. Industries & Commerce..xlsx",
+    "department_code": "DEPT_11_INDUSTRIES_COMMERCE",
+    "department_name": "Department of Industries & Commerce",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Indus. Office",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Blank data column(s): Shamator, Chumoukedima."
+    ]
+  },
+  {
+    "filename": "11. Industries & Commerce..xlsx",
+    "department_code": "DEPT_11_INDUSTRIES_COMMERCE",
+    "department_name": "Department of Industries & Commerce",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "No. of Tradewise",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 3 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 1 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "11. Industries & Commerce..xlsx",
+    "department_code": "DEPT_11_INDUSTRIES_COMMERCE",
+    "department_name": "Department of Industries & Commerce",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "MSMEs",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 5 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 1 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "11. Industries & Commerce..xlsx",
+    "department_code": "DEPT_11_INDUSTRIES_COMMERCE",
+    "department_name": "Department of Industries & Commerce",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Farm of citr & Med",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Blank data column(s): Dimapur, Peren, Kiphire, Niuland, Shamator, Tseminyu, Noklak, Meluri."
+    ]
+  },
+  {
+    "filename": "11. Industries & Commerce..xlsx",
+    "department_code": "DEPT_11_INDUSTRIES_COMMERCE",
+    "department_name": "Department of Industries & Commerce",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Trade centre & Eco Zone",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Blank data column(s): Tuensang, Mkg., Zunheboto, Wokha, Dmp., Kma., Phek, Kiphire, Longleng, Peren, Niuland, Tseminyu, Shamator."
+    ]
+  },
+  {
+    "filename": "11. Industries & Commerce..xlsx",
+    "department_code": "DEPT_11_INDUSTRIES_COMMERCE",
+    "department_name": "Department of Industries & Commerce",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "PMEGP",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "12. Power..xlsx",
+    "department_code": "DEPT_12_POWER",
+    "department_name": "Department of Power",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Distribution Assets",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multiple stacked tables detected on single worksheet (3 tables: R1: Table No. 12.1: TOTAL INSTALLED POWER GENERAT; R10: Table No. 12.2: TRANSMISSION LINES FOR FY 202; R17: Table No. 12.3: DISTRIBUTION NETWORKS FOR FY ). Admin confirmation required to split into separate form sections/subforms.",
+      "Contains 5 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 2 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "12. Power..xlsx",
+    "department_code": "DEPT_12_POWER",
+    "department_name": "Department of Power",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Category wise",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 3 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "12. Power..xlsx",
+    "department_code": "DEPT_12_POWER",
+    "department_name": "Department of Power",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Revenue Receipt",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multiple stacked tables detected on single worksheet (2 tables: R1: Table No. 12.5: QUARTERLY REVENUE RECEIPTS (W; R9: Table No. 12.6: POWER PURCHASED AND REVENUE R). Admin confirmation required to split into separate form sections/subforms.",
+      "Contains 3 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 1 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "12. Power..xlsx",
+    "department_code": "DEPT_12_POWER",
+    "department_name": "Department of Power",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Power Proj",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 8 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "12. Power..xlsx",
+    "department_code": "DEPT_12_POWER",
+    "department_name": "Department of Power",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Electrification",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "13. 1 & 2 PWD (R&B, Highway)..xlsx",
+    "department_code": "DEPT_13A_PWD_RB_HIGHWAY",
+    "department_name": "Public Works Department (R&B, Highway)",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Districtwise",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "13. 1 & 2 PWD (R&B, Highway)..xlsx",
+    "department_code": "DEPT_13A_PWD_RB_HIGHWAY",
+    "department_name": "Public Works Department (R&B, Highway)",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Details",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 3 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "13. 3 & 4 Transport & Communication..xlsx",
+    "department_code": "DEPT_13B_TRANSPORT_COMMUNICATION",
+    "department_name": "Department of Transport & Communication",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "No. of Vech",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "13. 3 & 4 Transport & Communication..xlsx",
+    "department_code": "DEPT_13B_TRANSPORT_COMMUNICATION",
+    "department_name": "Department of Transport & Communication",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Driving license",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "13. 3 & 4 Transport & Communication..xlsx",
+    "department_code": "DEPT_13B_TRANSPORT_COMMUNICATION",
+    "department_name": "Department of Transport & Communication",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Revenue",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Blank data column(s): Motor Vehicle Tax, Goods Tax, Passenger tax, Road safety Tax/Cess, Fees, Penalties."
+    ]
+  },
+  {
+    "filename": "14. Post Office..xlsx",
+    "department_code": "DEPT_14_POST_OFFICE",
+    "department_name": "Department of Posts (Post Office)",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Post Office",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "15. Tourism..xlsx",
+    "department_code": "DEPT_15_TOURISM",
+    "department_name": "Department of Tourism",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "No. of Ht & Rt",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Stray/scratch cell(s) outside main table at column(s): [6]."
+    ]
+  },
+  {
+    "filename": "15. Tourism..xlsx",
+    "department_code": "DEPT_15_TOURISM",
+    "department_name": "Department of Tourism",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Paying Guest",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "16. Banking..xlsx",
+    "department_code": "DEPT_16_BANKING",
+    "department_name": "Banking / Lead Bank (SLBC)",
+    "mapping_confidence": "MEDIUM",
+    "worksheet_name": "Bankwise 2026",
+    "workbook_issues": [
+      "Confirm nodal Banking/SLBC account owner."
+    ],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 3-4).",
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "16. Banking..xlsx",
+    "department_code": "DEPT_16_BANKING",
+    "department_name": "Banking / Lead Bank (SLBC)",
+    "mapping_confidence": "MEDIUM",
+    "worksheet_name": "Districtwise 2026",
+    "workbook_issues": [
+      "Confirm nodal Banking/SLBC account owner."
+    ],
+    "worksheet_issues": [
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "16. Banking..xlsx",
+    "department_code": "DEPT_16_BANKING",
+    "department_name": "Banking / Lead Bank (SLBC)",
+    "mapping_confidence": "MEDIUM",
+    "worksheet_name": "ATMs",
+    "workbook_issues": [
+      "Confirm nodal Banking/SLBC account owner."
+    ],
+    "worksheet_issues": [
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "17. Co-Operative..xlsx",
+    "department_code": "DEPT_17_COOPERATIVE",
+    "department_name": "Department of Co-operation",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Total No. of Co-Op Societies",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 3 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "17. Co-Operative..xlsx",
+    "department_code": "DEPT_17_COOPERATIVE",
+    "department_name": "Department of Co-operation",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Sheet1",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Blank data column(s): Shamator, Satakha, Mangkolemba, Pfutsero."
+    ]
+  },
+  {
+    "filename": "17. Co-Operative..xlsx",
+    "department_code": "DEPT_17_COOPERATIVE",
+    "department_name": "Department of Co-operation",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Outstanding Loan",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "18. Health..xlsx",
+    "department_code": "DEPT_18_HEALTH",
+    "department_name": "Department of Health & Family Welfare",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "No. of Beds",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 3 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "18. Health..xlsx",
+    "department_code": "DEPT_18_HEALTH",
+    "department_name": "Department of Health & Family Welfare",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Patient Treated",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "18. Health..xlsx",
+    "department_code": "DEPT_18_HEALTH",
+    "department_name": "Department of Health & Family Welfare",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Ayushman Bharat-Health & Well",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "18. Health..xlsx",
+    "department_code": "DEPT_18_HEALTH",
+    "department_name": "Department of Health & Family Welfare",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Medic Personnel-I",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "18. Health..xlsx",
+    "department_code": "DEPT_18_HEALTH",
+    "department_name": "Department of Health & Family Welfare",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Medic Personnel - II",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "18. Health..xlsx",
+    "department_code": "DEPT_18_HEALTH",
+    "department_name": "Department of Health & Family Welfare",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Docs with Desig",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "18. Health..xlsx",
+    "department_code": "DEPT_18_HEALTH",
+    "department_name": "Department of Health & Family Welfare",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "ALLOPATHIC DOCTORS",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 3 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "18. Health..xlsx",
+    "department_code": "DEPT_18_HEALTH",
+    "department_name": "Department of Health & Family Welfare",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "GENDER-HIV TESTED AT SA-ICTC",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3)."
+    ]
+  },
+  {
+    "filename": "18. Health..xlsx",
+    "department_code": "DEPT_18_HEALTH",
+    "department_name": "Department of Health & Family Welfare",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "PREGNANT WOMEN ANC AT SAICTC",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "18. Health..xlsx",
+    "department_code": "DEPT_18_HEALTH",
+    "department_name": "Department of Health & Family Welfare",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "HIV TESTED AT ICTC",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "18. Health..xlsx",
+    "department_code": "DEPT_18_HEALTH",
+    "department_name": "Department of Health & Family Welfare",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Anti-Retroviral Drug by Sex",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-4).",
+      "Contains 5 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 1 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "18. Health..xlsx",
+    "department_code": "DEPT_18_HEALTH",
+    "department_name": "Department of Health & Family Welfare",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Fam Planning",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 11 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "18. Health..xlsx",
+    "department_code": "DEPT_18_HEALTH",
+    "department_name": "Department of Health & Family Welfare",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "AB PM JAY",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "18. Health..xlsx",
+    "department_code": "DEPT_18_HEALTH",
+    "department_name": "Department of Health & Family Welfare",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Sheet3",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-6).",
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "18. Health..xlsx",
+    "department_code": "DEPT_18_HEALTH",
+    "department_name": "Department of Health & Family Welfare",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Sheet7",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 36 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "18. Health..xlsx",
+    "department_code": "DEPT_18_HEALTH",
+    "department_name": "Department of Health & Family Welfare",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Sheet8",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 3-4).",
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "18. Health..xlsx",
+    "department_code": "DEPT_18_HEALTH",
+    "department_name": "Department of Health & Family Welfare",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Sheet9",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "19. School Education..xlsx",
+    "department_code": "DEPT_19_SCHOOL_EDUCATION",
+    "department_name": "Department of School Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "GER%",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 3-4).",
+      "Contains 11 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 1 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "19. School Education..xlsx",
+    "department_code": "DEPT_19_SCHOOL_EDUCATION",
+    "department_name": "Department of School Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "GPI",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "19. School Education..xlsx",
+    "department_code": "DEPT_19_SCHOOL_EDUCATION",
+    "department_name": "Department of School Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Promotion %",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "19. School Education..xlsx",
+    "department_code": "DEPT_19_SCHOOL_EDUCATION",
+    "department_name": "Department of School Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Retention %",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "19. School Education..xlsx",
+    "department_code": "DEPT_19_SCHOOL_EDUCATION",
+    "department_name": "Department of School Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Repitition%",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "19. School Education..xlsx",
+    "department_code": "DEPT_19_SCHOOL_EDUCATION",
+    "department_name": "Department of School Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Dropout %",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "19. School Education..xlsx",
+    "department_code": "DEPT_19_SCHOOL_EDUCATION",
+    "department_name": "Department of School Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Teachers.",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "19. School Education..xlsx",
+    "department_code": "DEPT_19_SCHOOL_EDUCATION",
+    "department_name": "Department of School Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Toilet.",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "19. School Education..xlsx",
+    "department_code": "DEPT_19_SCHOOL_EDUCATION",
+    "department_name": "Department of School Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Enrollment.",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 3-4).",
+      "Contains 11 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 1 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "19. School Education..xlsx",
+    "department_code": "DEPT_19_SCHOOL_EDUCATION",
+    "department_name": "Department of School Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Pupil Teacher Ratio",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 3-4).",
+      "Contains 10 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 1 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "19. School Education..xlsx",
+    "department_code": "DEPT_19_SCHOOL_EDUCATION",
+    "department_name": "Department of School Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "No. of School.",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Blank data column(s): JNV, KV, Un_Reg. Private."
+    ]
+  },
+  {
+    "filename": "19. School Education..xlsx",
+    "department_code": "DEPT_19_SCHOOL_EDUCATION",
+    "department_name": "Department of School Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Govt School",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "19. School Education..xlsx",
+    "department_code": "DEPT_19_SCHOOL_EDUCATION",
+    "department_name": "Department of School Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "HSLC",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 9 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 1 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "19. School Education..xlsx",
+    "department_code": "DEPT_19_SCHOOL_EDUCATION",
+    "department_name": "Department of School Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "HSSLC",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 4-5).",
+      "Contains 85 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 11 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "19. School Education..xlsx",
+    "department_code": "DEPT_19_SCHOOL_EDUCATION",
+    "department_name": "Department of School Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Sheet1",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "19. School Education..xlsx",
+    "department_code": "DEPT_19_SCHOOL_EDUCATION",
+    "department_name": "Department of School Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Sheet2",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Worksheet is completely empty."
+    ]
+  },
+  {
+    "filename": "20. Higher Education..xlsx",
+    "department_code": "DEPT_20_HIGHER_EDUCATION",
+    "department_name": "Department of Higher Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "MANAGEMENT WISE 2024-25",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 3 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 2 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "20. Higher Education..xlsx",
+    "department_code": "DEPT_20_HIGHER_EDUCATION",
+    "department_name": "Department of Higher Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "DISTRICT WISE STUDENT",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-4).",
+      "Contains 4 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 2 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "20. Higher Education..xlsx",
+    "department_code": "DEPT_20_HIGHER_EDUCATION",
+    "department_name": "Department of Higher Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Sheet2",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 1 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "20. Higher Education..xlsx",
+    "department_code": "DEPT_20_HIGHER_EDUCATION",
+    "department_name": "Department of Higher Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "GENDER RATIO",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Blank data column(s): Level - M.Phil, Category - PWD.",
+      "Contains 2 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "20. Higher Education..xlsx",
+    "department_code": "DEPT_20_HIGHER_EDUCATION",
+    "department_name": "Department of Higher Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "RESULT ",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-5).",
+      "Contains 6 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Blank data column(s): Level - Grand Total - Appeared.",
+      "Contains 2 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "20. Higher Education..xlsx",
+    "department_code": "DEPT_20_HIGHER_EDUCATION",
+    "department_name": "Department of Higher Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "NO OF TEACHERS",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-5).",
+      "Contains 3 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 2 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "20. Higher Education..xlsx",
+    "department_code": "DEPT_20_HIGHER_EDUCATION",
+    "department_name": "Department of Higher Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "TEACHING FACULTY",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-5).",
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 2 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "20. Higher Education..xlsx",
+    "department_code": "DEPT_20_HIGHER_EDUCATION",
+    "department_name": "Department of Higher Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "TEACHER PUPIL RATIO",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 3 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 2 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "20. Higher Education..xlsx",
+    "department_code": "DEPT_20_HIGHER_EDUCATION",
+    "department_name": "Department of Higher Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "PRIVATE HOSTELS",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 1 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "20. Higher Education..xlsx",
+    "department_code": "DEPT_20_HIGHER_EDUCATION",
+    "department_name": "Department of Higher Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "GER",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 3 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 2 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "20. Higher Education..xlsx",
+    "department_code": "DEPT_20_HIGHER_EDUCATION",
+    "department_name": "Department of Higher Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "SCHOLARSHIP NAGALAND",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 1 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "20. Higher Education..xlsx",
+    "department_code": "DEPT_20_HIGHER_EDUCATION",
+    "department_name": "Department of Higher Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "GOVERNMENT HOSTELS",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 3 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 2 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "20. Higher Education..xlsx",
+    "department_code": "DEPT_20_HIGHER_EDUCATION",
+    "department_name": "Department of Higher Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Sheet1",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Stray/scratch cell(s) outside main table at column(s): [5].",
+      "Contains 1 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "21. Dte of Technical Education.xlsx",
+    "department_code": "DEPT_21_TECHNICAL_EDUCATION",
+    "department_name": "Directorate of Technical Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Sheet1",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "21. Dte of Technical Education.xlsx",
+    "department_code": "DEPT_21_TECHNICAL_EDUCATION",
+    "department_name": "Directorate of Technical Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Sheet2",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "21. Dte of Technical Education.xlsx",
+    "department_code": "DEPT_21_TECHNICAL_EDUCATION",
+    "department_name": "Directorate of Technical Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Sheet3",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "21. Dte of Technical Education.xlsx",
+    "department_code": "DEPT_21_TECHNICAL_EDUCATION",
+    "department_name": "Directorate of Technical Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Sheet4",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "21. Dte of Technical Education.xlsx",
+    "department_code": "DEPT_21_TECHNICAL_EDUCATION",
+    "department_name": "Directorate of Technical Education",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Sheet5",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Stray/scratch cell(s) outside main table at column(s): [6]."
+    ]
+  },
+  {
+    "filename": "22. Employment..xlsx",
+    "department_code": "DEPT_22_EMPLOYMENT",
+    "department_name": "Directorate of Employment, Skill Development & Entrepreneurship",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Sheet3",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "22. Employment..xlsx",
+    "department_code": "DEPT_22_EMPLOYMENT",
+    "department_name": "Directorate of Employment, Skill Development & Entrepreneurship",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "No. of Trainees",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "22. Employment..xlsx",
+    "department_code": "DEPT_22_EMPLOYMENT",
+    "department_name": "Directorate of Employment, Skill Development & Entrepreneurship",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Sheet1",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 1 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "22. Employment..xlsx",
+    "department_code": "DEPT_22_EMPLOYMENT",
+    "department_name": "Directorate of Employment, Skill Development & Entrepreneurship",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Sheet2",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "23. Public Finance..xlsx",
+    "department_code": "DEPT_23_PUBLIC_FINANCE",
+    "department_name": "Department of Finance (Public Finance)",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Sheet2",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 13 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 5 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "23. Public Finance..xlsx",
+    "department_code": "DEPT_23_PUBLIC_FINANCE",
+    "department_name": "Department of Finance (Public Finance)",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Sheet3",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "24. Taxes..xlsx",
+    "department_code": "DEPT_24_TAXES",
+    "department_name": "Department of Taxes",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Reg. Dealers",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 3-4).",
+      "Contains 3 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "24. Taxes..xlsx",
+    "department_code": "DEPT_24_TAXES",
+    "department_name": "Department of Taxes",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Revenue",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 3-4).",
+      "Contains 5 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 2 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "26. Price.xlsx",
+    "department_code": "DEPT_26_PRICE",
+    "department_name": "Directorate of Economics & Statistics (Price)",
+    "mapping_confidence": "MEDIUM",
+    "worksheet_name": "Sheet1",
+    "workbook_issues": [
+      "Confirm whether Price Statistics (Ch 26) uses a dedicated account or shared DES account."
+    ],
+    "worksheet_issues": [
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "26. Price.xlsx",
+    "department_code": "DEPT_26_PRICE",
+    "department_name": "Directorate of Economics & Statistics (Price)",
+    "mapping_confidence": "MEDIUM",
+    "worksheet_name": "Sheet2",
+    "workbook_issues": [
+      "Confirm whether Price Statistics (Ch 26) uses a dedicated account or shared DES account."
+    ],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "27. Police and Prison.xlsx",
+    "department_code": "DEPT_27_POLICE_PRISON",
+    "department_name": "Nagaland Police & Prisons",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "No. of PS",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "27. Police and Prison.xlsx",
+    "department_code": "DEPT_27_POLICE_PRISON",
+    "department_name": "Nagaland Police & Prisons",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Incident",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-4).",
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "27. Police and Prison.xlsx",
+    "department_code": "DEPT_27_POLICE_PRISON",
+    "department_name": "Nagaland Police & Prisons",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Sheet2",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-4).",
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "27. Police and Prison.xlsx",
+    "department_code": "DEPT_27_POLICE_PRISON",
+    "department_name": "Nagaland Police & Prisons",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Personnel",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "27. Police and Prison.xlsx",
+    "department_code": "DEPT_27_POLICE_PRISON",
+    "department_name": "Nagaland Police & Prisons",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Sheet1",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Blank data column(s): Sub-Jail."
+    ]
+  },
+  {
+    "filename": "28. Fire & Emergency Service..xlsx",
+    "department_code": "DEPT_28_FIRE_EMERGENCY",
+    "department_name": "Directorate of Fire & Emergency Services",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Fire Inc",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 3 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 1 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "28. Fire & Emergency Service..xlsx",
+    "department_code": "DEPT_28_FIRE_EMERGENCY",
+    "department_name": "Directorate of Fire & Emergency Services",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "No. of Fire Station",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 16 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Stray/scratch cell(s) outside main table at column(s): [16384]."
+    ]
+  },
+  {
+    "filename": "29. Geology & Minning..xlsx",
+    "department_code": "DEPT_29_GEOLOGY_MINING",
+    "department_name": "Department of Geology & Mining",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Mineral Resources",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-5).",
+      "Contains 11 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "29. Geology & Minning..xlsx",
+    "department_code": "DEPT_29_GEOLOGY_MINING",
+    "department_name": "Department of Geology & Mining",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Coal Production",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multiple stacked tables detected on single worksheet (2 tables: R1: Table No. 28.2: DISTRICT- WISE MONTHLY COAL P; R16: Table No. 29.3: REVENUE GENERATED FROM MINERA). Admin confirmation required to split into separate form sections/subforms.",
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 5 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "29. Geology & Minning..xlsx",
+    "department_code": "DEPT_29_GEOLOGY_MINING",
+    "department_name": "Department of Geology & Mining",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Tubewell",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3)."
+    ]
+  },
+  {
+    "filename": "29. Geology & Minning..xlsx",
+    "department_code": "DEPT_29_GEOLOGY_MINING",
+    "department_name": "Department of Geology & Mining",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Hydrographic Station",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 8 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Column(s) missing header cell in header row: C."
+    ]
+  },
+  {
+    "filename": "29. Geology & Minning..xlsx",
+    "department_code": "DEPT_29_GEOLOGY_MINING",
+    "department_name": "Department of Geology & Mining",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Water Samples",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 3 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "3. Economy of the State.xls",
+    "department_code": "DEPT_03_DES_ECONOMY",
+    "department_name": "Directorate of Economics & Statistics (Economy of the State)",
+    "mapping_confidence": "MEDIUM",
+    "worksheet_name": "GSVA Current",
+    "workbook_issues": [
+      "Legacy .xls workbook; GSVA/NSVA compiled by Economics & Statistics. Confirm account assignment (shared with Ch 1&2 / Ch 26 or separate)."
+    ],
+    "worksheet_issues": [
+      "Legacy .xls binary format (recommend preserving source and supporting xlrd ingestion)."
+    ]
+  },
+  {
+    "filename": "3. Economy of the State.xls",
+    "department_code": "DEPT_03_DES_ECONOMY",
+    "department_name": "Directorate of Economics & Statistics (Economy of the State)",
+    "mapping_confidence": "MEDIUM",
+    "worksheet_name": "GSVA Const",
+    "workbook_issues": [
+      "Legacy .xls workbook; GSVA/NSVA compiled by Economics & Statistics. Confirm account assignment (shared with Ch 1&2 / Ch 26 or separate)."
+    ],
+    "worksheet_issues": [
+      "Legacy .xls binary format (recommend preserving source and supporting xlrd ingestion)."
+    ]
+  },
+  {
+    "filename": "3. Economy of the State.xls",
+    "department_code": "DEPT_03_DES_ECONOMY",
+    "department_name": "Directorate of Economics & Statistics (Economy of the State)",
+    "mapping_confidence": "MEDIUM",
+    "worksheet_name": "NSVA Current",
+    "workbook_issues": [
+      "Legacy .xls workbook; GSVA/NSVA compiled by Economics & Statistics. Confirm account assignment (shared with Ch 1&2 / Ch 26 or separate)."
+    ],
+    "worksheet_issues": [
+      "Legacy .xls binary format (recommend preserving source and supporting xlrd ingestion)."
+    ]
+  },
+  {
+    "filename": "3. Economy of the State.xls",
+    "department_code": "DEPT_03_DES_ECONOMY",
+    "department_name": "Directorate of Economics & Statistics (Economy of the State)",
+    "mapping_confidence": "MEDIUM",
+    "worksheet_name": "NSVA Const",
+    "workbook_issues": [
+      "Legacy .xls workbook; GSVA/NSVA compiled by Economics & Statistics. Confirm account assignment (shared with Ch 1&2 / Ch 26 or separate)."
+    ],
+    "worksheet_issues": [
+      "Legacy .xls binary format (recommend preserving source and supporting xlrd ingestion)."
+    ]
+  },
+  {
+    "filename": "30. Legal Metrology & Consumer Protection..xlsx",
+    "department_code": "DEPT_30_LEGAL_METROLOGY",
+    "department_name": "Department of Legal Metrology & Consumer Protection",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Prosecution",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 17 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "30. Legal Metrology & Consumer Protection..xlsx",
+    "department_code": "DEPT_30_LEGAL_METROLOGY",
+    "department_name": "Department of Legal Metrology & Consumer Protection",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Annual Fee",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "31. Labour Deptt..xlsx",
+    "department_code": "DEPT_31_LABOUR",
+    "department_name": "Department of Labour",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Rate of wages",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "31. Labour Deptt..xlsx",
+    "department_code": "DEPT_31_LABOUR",
+    "department_name": "Department of Labour",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "No. of Factories",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "31. Labour Deptt..xlsx",
+    "department_code": "DEPT_31_LABOUR",
+    "department_name": "Department of Labour",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Beneficiaries",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "32. PHED..xlsx",
+    "department_code": "DEPT_32_PHED",
+    "department_name": "Public Health Engineering Department (PHED)",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "PWS & FHTC",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 3 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "33. Social Security & Welfare Service..xlsx",
+    "department_code": "DEPT_33_SOCIAL_WELFARE",
+    "department_name": "Department of Social Welfare (Social Security & Welfare Service)",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Social Securities",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 11 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 4 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "34. Food & Civil Supplies..xlsx",
+    "department_code": "DEPT_34_FOOD_CIVIL_SUPPLIES",
+    "department_name": "Department of Food & Civil Supplies",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Beneficiaries",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "34. Food & Civil Supplies..xlsx",
+    "department_code": "DEPT_34_FOOD_CIVIL_SUPPLIES",
+    "department_name": "Department of Food & Civil Supplies",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Sheet1",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 43 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "35. Rural Development Department..xlsx",
+    "department_code": "DEPT_35_RURAL_DEVELOPMENT",
+    "department_name": "Department of Rural Development",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "PMAY-Gramin",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 3-4).",
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 1 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "35. Rural Development Department..xlsx",
+    "department_code": "DEPT_35_RURAL_DEVELOPMENT",
+    "department_name": "Department of Rural Development",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "MGNREGS-E",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 3-4).",
+      "Contains 3 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "35. Rural Development Department..xlsx",
+    "department_code": "DEPT_35_RURAL_DEVELOPMENT",
+    "department_name": "Department of Rural Development",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "MGNREGS-FP",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 3-4).",
+      "Contains 12 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Blank data column(s): Cumulative Expenditure (in lakhs) - Advances."
+    ]
+  },
+  {
+    "filename": "35. Rural Development Department..xlsx",
+    "department_code": "DEPT_35_RURAL_DEVELOPMENT",
+    "department_name": "Department of Rural Development",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "NSRLM",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 3-4).",
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Blank data column(s): Total SHG assisted - Disabled."
+    ]
+  },
+  {
+    "filename": "36. District Administration.xlsx",
+    "department_code": "DEPT_36_DISTRICT_ADMIN",
+    "department_name": "District Administration / Commissioner Nagaland",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "ILP",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 39 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 2 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "36. District Administration.xlsx",
+    "department_code": "DEPT_36_DISTRICT_ADMIN",
+    "department_name": "District Administration / Commissioner Nagaland",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Circuit House",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 36 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 2 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "36. District Administration.xlsx",
+    "department_code": "DEPT_36_DISTRICT_ADMIN",
+    "department_name": "District Administration / Commissioner Nagaland",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Arms Licence",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 4 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 1 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "36. District Administration.xlsx",
+    "department_code": "DEPT_36_DISTRICT_ADMIN",
+    "department_name": "District Administration / Commissioner Nagaland",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "SC,ST,IIC",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 36 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 2 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "36. District Administration.xlsx",
+    "department_code": "DEPT_36_DISTRICT_ADMIN",
+    "department_name": "District Administration / Commissioner Nagaland",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Administrative Circles,blocks e",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 1 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "37. 10. Passport Issued and Pending application by district in Nagaland.xlsx",
+    "department_code": "DEPT_37_10_PASSPORT",
+    "department_name": "Home Department / Passport Cell (Passport Statistics)",
+    "mapping_confidence": "MEDIUM",
+    "worksheet_name": "Sheet1",
+    "workbook_issues": [
+      "Confirm nodal department for Passport Issued & Pending Applications (RPO/Home)."
+    ],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "37. 11. PIMS.xlsx",
+    "department_code": "DEPT_37_11_PIMS",
+    "department_name": "Personnel & Administrative Reforms (PIMS)",
+    "mapping_confidence": "MEDIUM",
+    "worksheet_name": "Sheet2",
+    "workbook_issues": [
+      "Confirm PIMS nodal department (P&AR / Finance PIMS cell)."
+    ],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-4).",
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "37. 2. IPR..xlsx",
+    "department_code": "DEPT_37_02_IPR",
+    "department_name": "Directorate of Information & Public Relations (IPR)",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Newspaper",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 2 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "37. 3-4. Art & Culture.xlsx",
+    "department_code": "DEPT_37_03_ART_CULTURE",
+    "department_name": "Department of Art & Culture",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Sheet1",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "37. 5. Information Technology & Communication.xlsx",
+    "department_code": "DEPT_37_05_ITC",
+    "department_name": "Department of Information Technology & Communication",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Sheet1",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "37. 6. Nagaland House.xlsx",
+    "department_code": "DEPT_37_06_NAGALAND_HOUSE",
+    "department_name": "Nagaland House",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Sheet1",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 12 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "37. 7. CEO Nagaland.xlsx",
+    "department_code": "DEPT_37_07_CEO_NAGALAND",
+    "department_name": "Chief Electoral Officer (CEO) Nagaland",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Electors & Polling Station",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "37. 8-9. Deptt. of Land Records & Survey.xlsx",
+    "department_code": "DEPT_37_08_LAND_RECORDS",
+    "department_name": "Department of Land Records & Survey",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Nagaland",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "37. 8-9. Deptt. of Land Records & Survey.xlsx",
+    "department_code": "DEPT_37_08_LAND_RECORDS",
+    "department_name": "Department of Land Records & Survey",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Sheet1",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 5 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 4 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "37.12-13. Planning & Transformation.xlsx",
+    "department_code": "DEPT_37_12_PLANNING",
+    "department_name": "Department of Planning & Transformation",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Sheet1",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 4 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 1 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "37.14-15. Youth Resources & Sports.xlsx",
+    "department_code": "DEPT_37_14_YOUTH_SPORTS",
+    "department_name": "Department of Youth Resources & Sports",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Sheet1",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 35 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "37.14-15. Youth Resources & Sports.xlsx",
+    "department_code": "DEPT_37_14_YOUTH_SPORTS",
+    "department_name": "Department of Youth Resources & Sports",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Sheet2",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 1 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "37.14-15. Youth Resources & Sports.xlsx",
+    "department_code": "DEPT_37_14_YOUTH_SPORTS",
+    "department_name": "Department of Youth Resources & Sports",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Sheet3",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Worksheet is completely empty."
+    ]
+  },
+  {
+    "filename": "4. Agriculture..xlsx",
+    "department_code": "DEPT_04_AGRICULTURE",
+    "department_name": "Department of Agriculture",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "A.Cereals",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 24 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 1 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "4. Agriculture..xlsx",
+    "department_code": "DEPT_04_AGRICULTURE",
+    "department_name": "Department of Agriculture",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "B.Pulses",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 25 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 1 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "4. Agriculture..xlsx",
+    "department_code": "DEPT_04_AGRICULTURE",
+    "department_name": "Department of Agriculture",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "C.Oilseeds",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 19 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 1 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "4. Agriculture..xlsx",
+    "department_code": "DEPT_04_AGRICULTURE",
+    "department_name": "Department of Agriculture",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "D.Commercial",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 28 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 1 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "4. Agriculture..xlsx",
+    "department_code": "DEPT_04_AGRICULTURE",
+    "department_name": "Department of Agriculture",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "C.F &P",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 2 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 1 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "4. Agriculture..xlsx",
+    "department_code": "DEPT_04_AGRICULTURE",
+    "department_name": "Department of Agriculture",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "LUS",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "5. Horticulture..xlsx",
+    "department_code": "DEPT_05_HORTICULTURE",
+    "department_name": "Department of Horticulture",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "1. vegetables",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 62 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "5. Horticulture..xlsx",
+    "department_code": "DEPT_05_HORTICULTURE",
+    "department_name": "Department of Horticulture",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "2. floriculture",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 24 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Blank data column(s): Longleng, Noklak.",
+      "Column(s) missing header cell in header row: C."
+    ]
+  },
+  {
+    "filename": "5. Horticulture..xlsx",
+    "department_code": "DEPT_05_HORTICULTURE",
+    "department_name": "Department of Horticulture",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "3. Aromatic.",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 8 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "5. Horticulture..xlsx",
+    "department_code": "DEPT_05_HORTICULTURE",
+    "department_name": "Department of Horticulture",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "IV. Spices.",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 30 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "5. Horticulture..xlsx",
+    "department_code": "DEPT_05_HORTICULTURE",
+    "department_name": "Department of Horticulture",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "V. Fruit",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 58 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "5. Horticulture..xlsx",
+    "department_code": "DEPT_05_HORTICULTURE",
+    "department_name": "Department of Horticulture",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "VI. Plantation Crop",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 14 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "6. Sericulture..xlsx",
+    "department_code": "DEPT_06_SERICULTURE",
+    "department_name": "Department of Sericulture",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Sericulture",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 8 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "7. Veterinary..xlsx",
+    "department_code": "DEPT_07_VETERINARY",
+    "department_name": "Department of Animal Husbandry & Veterinary Services",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Vet Census",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 11 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "7. Veterinary..xlsx",
+    "department_code": "DEPT_07_VETERINARY",
+    "department_name": "Department of Animal Husbandry & Veterinary Services",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "No. of Vet.",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 5 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 3 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "7. Veterinary..xlsx",
+    "department_code": "DEPT_07_VETERINARY",
+    "department_name": "Department of Animal Husbandry & Veterinary Services",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Per. of Vet",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "7. Veterinary..xlsx",
+    "department_code": "DEPT_07_VETERINARY",
+    "department_name": "Department of Animal Husbandry & Veterinary Services",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Milk, Meat, Species",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multiple stacked tables detected on single worksheet (2 tables: R1: Table No. 7.4: MILK AND EGG PRODUCTION IN NAG; R6: Table No. 7.5: NUMBER OF ANIMALS SLAUGHTERED ). Admin confirmation required to split into separate form sections/subforms.",
+      "Contains 9 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Column(s) missing header cell in header row: E, F.",
+      "Contains 1 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "8. Forest..xlsx",
+    "department_code": "DEPT_08_FOREST",
+    "department_name": "Department of Environment, Forests & Climate Change",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "District",
+    "workbook_issues": [],
+    "worksheet_issues": [
+      "Multi-row merged header detected (rows 2-3).",
+      "Contains 1 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  },
+  {
+    "filename": "9. S&W Conserv..xlsx",
+    "department_code": "DEPT_09_SOIL_WATER_CONSERVATION",
+    "department_name": "Department of Soil & Water Conservation",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Rainfall",
+    "workbook_issues": [
+      "Workbook covers Chapter 9 (Climate & Rainfall) submitted by Soil & Water Conservation."
+    ],
+    "worksheet_issues": [
+      "Contains 29 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Stray/scratch cell(s) outside main table at column(s): [18].",
+      "Contains 1 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "9. S&W Conserv..xlsx",
+    "department_code": "DEPT_09_SOIL_WATER_CONSERVATION",
+    "department_name": "Department of Soil & Water Conservation",
+    "mapping_confidence": "HIGH",
+    "worksheet_name": "Temperature",
+    "workbook_issues": [
+      "Workbook covers Chapter 9 (Climate & Rainfall) submitted by Soil & Water Conservation."
+    ],
+    "worksheet_issues": [
+      "Contains 30 merged cell range(s) inside data rows (hierarchical/grouped rows).",
+      "Contains 1 inline section divider row(s) inside table."
+    ]
+  },
+  {
+    "filename": "annexure-I.xlsx",
+    "department_code": "META_ANNEXURE_I",
+    "department_name": "Annexure-I Publication Metadata (Reference File)",
+    "mapping_confidence": "ADMIN_REVIEW_REQUIRED",
+    "worksheet_name": "Sheet1",
+    "workbook_issues": [
+      "Publication metadata sheet, not a departmental data-entry template."
+    ],
+    "worksheet_issues": [
+      "Contains 9 merged cell range(s) inside data rows (hierarchical/grouped rows)."
+    ]
+  }
+]
