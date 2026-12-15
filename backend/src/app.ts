@@ -18,7 +18,12 @@ export function createApp() {
   app.use(
     cors({
       origin(origin, callback) {
-        if (!origin || env.corsOrigins.includes(origin)) {
+        if (
+          !origin ||
+          env.corsOrigins.includes(origin) ||
+          origin === "https://handbook-link.vercel.app" ||
+          /^https:\/\/frontend-[a-z0-9-]+abhishekkumarcoder21-2036s-projects\.vercel\.app$/.test(origin)
+        ) {
           callback(null, true);
           return;
         }

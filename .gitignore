@@ -1,6 +1,7 @@
 # Secrets & Environment
 .env
 *.env.local
+.vercel/
 reports/initial_department_credentials.csv
 
 # Dependencies & Build Outputs
